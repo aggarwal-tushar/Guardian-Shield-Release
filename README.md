@@ -1,8 +1,8 @@
-# Guardian Shield — Releases (`v1.0.8`)
+# Guardian Shield — Release (`v1.0.8`)
 
-Official APK distribution repository for **Guardian Shield** (for parents' Android phones) and **Guardian Family View** (for Family Admin phones).
+Official Android APK release repository for **Guardian Shield** (for parents' Android phones) and **Guardian Family View** (for Family Admin phones).
 
-> **Latest Release:** [`v1.0.8`](https://github.com/aggarwal-tushar/Guardian-Shield-Releases/releases/latest)
+> **Latest Release:** [`v1.0.8`](https://github.com/aggarwal-tushar/Guardian-Shield-Release/releases/latest)
 
 ---
 
@@ -17,7 +17,7 @@ Official APK distribution repository for **Guardian Shield** (for parents' Andro
 
 ## Quick Setup Guide
 
-1. **Download both APKs** from the [Latest Release](https://github.com/aggarwal-tushar/Guardian-Shield-Releases/releases/latest).
+1. **Download both APKs** from the [Latest Release](https://github.com/aggarwal-tushar/Guardian-Shield-Release/releases/latest).
 2. Install **`parent-shield-release.apk`** on the parent's phone and **`admin-companion-release.apk`** on the Family Admin's phone.
 3. Open **Guardian Shield** on the parent's phone to view its Pairing Passcode (**Show (30s)**).
 4. Open **Guardian Family View** on the Admin phone, tap **+ Add Phone**, enter a label, the Pairing Passcode, and a 5+ digit **Family PIN**.
@@ -27,6 +27,6 @@ Official APK distribution repository for **Guardian Shield** (for parents' Andro
 ---
 
 ## Privacy & Security
-- **End-to-End Encrypted Alerts:** Alerts are encrypted on-device with AES-256-GCM using keys derived from the Pairing Passcode before crossing `ntfy.sh`.
+- **End-to-End Encrypted Alerts:** Alerts are encrypted on-device with AES-256-GCM using keys derived from the Pairing Passcode before crossing `ntfy.sh` (or your own self-hosted `ntfy` server).
 - **Local-Only DNS Shield:** Guardian Shield's VPN filter (`VpnService`) runs strictly on-device to inspect DNS queries—no web traffic is routed through a remote VPN server.
 - **In-Place Updates:** All releases are signed with the same persistent release key, and both apps automatically notify you when a new version is available here.
