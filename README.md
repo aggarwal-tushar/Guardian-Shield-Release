@@ -1,8 +1,8 @@
-# Guardian Shield — Release (`v1.0.8`)
+# Guardian Shield — Release (`v1.0.9`)
 
 Official Android APK release repository for **Guardian Shield** (for parents' Android phones) and **Guardian Family View** (for Family Admin phones).
 
-> **Latest Release:** [`v1.0.8`](https://github.com/aggarwal-tushar/Guardian-Shield-Release/releases/latest)
+> **Latest Release:** [`v1.0.9`](https://github.com/aggarwal-tushar/Guardian-Shield-Release/releases/latest)
 
 ---
 
